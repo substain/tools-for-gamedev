@@ -220,6 +220,7 @@ An ever-growing list of tools, assets and resources for game development. This c
 * [Free Tex Packer](https://free-tex-packer.com/) (open source Texture Packer)
 * [Cheetah-Texture-Packer](https://github.com/scriptum/Cheetah-Texture-Packer) (Texture Packer)
 * [Free Sprite Sheet Packer](https://www.codeandweb.com/free-sprite-sheet-packer) (free web-based alternative to Texture Packer)
+* [SpriteSheetGen](https://spritesheetgen.com/) (AI 2D sprite sheet generator with transparent PNG/JSON/Godot export + free browser GIF/Video-to-Sprite-Sheet converters)
 * [Texture Packer](http://www.codeandweb.com/texturepacker) (Texture Packer, partially free)
 * [tilesplit](https://github.com/morganholly/tilesplit) (Tilesheet Splitter)
  
